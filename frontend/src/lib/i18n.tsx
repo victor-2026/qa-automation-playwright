@@ -145,7 +145,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'settings.language': { en: 'Language', ru: 'Язык' },
 
   // Admin
-  'admin.dashboard': { en: 'Admin Dashbord', ru: 'Админ-панель' },
+  'admin.dashboard': { en: 'Admin Dashboard', ru: 'Админ-панель' },
   'admin.users_mgmt': { en: 'User Management', ru: 'Управление пользователями' },
   'admin.content_mod': { en: 'Content Moderation', ru: 'Модерация контента' },
   'admin.users_desc': { en: 'Manage roles, verify accounts, ban users', ru: 'Управление ролями, верификация, блокировка' },
