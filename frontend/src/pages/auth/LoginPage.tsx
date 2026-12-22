@@ -58,7 +58,7 @@ export default function LoginPage() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                data-testid="auth-email-input-v2"
+                data-testid="auth-email-input"
                 className="input-field"
                 placeholder="admin@buzzhive.com"
                 required
